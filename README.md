@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=210&section=header&text=Aditya%20Thakur&fontSize=54&fontColor=f8fafc&fontAlignY=38&desc=B.Tech%20CSE%20(IoT)%20%7C%20Java%20Backend%20%26%20Full-Stack%20Developer&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Aditya Thakur Banner" />
+<!-- Header Banner (hosted directly in repo for instant, reliable rendering) -->
+<img src="./assets/header-banner.svg" width="100%" alt="Aditya Thakur — B.Tech CSE (IoT) | Java Backend & Full-Stack Developer" />
+
+<br />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/adityaforgit">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Netaji+Subhash+Engineering+College+%E2%80%A2+CSE+(IoT);Building+REST+APIs+with+Java+%26+Spring+Boot;Practicing+DSA+%26+Complexity+Analysis+in+Java;Creator+of+GradeCompass+%E2%80%A2+Contributor+at+Unnati+Portal" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Netaji+Subhash+Engineering+College+%E2%80%A2+CSE+(IoT);Building+REST+APIs+with+Java+%26+Spring+Boot;Practicing+DSA+%26+Complexity+Analysis+in+Java;Creator+of+CareBrief+%E2%80%A2+Builder+of+InfraAudit-AI" alt="Typing SVG" />
 </a>
 
 <br />
@@ -27,14 +29,14 @@
 
 ## 👨‍💻 Engineering Profile
 
-I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student at **Netaji Subhash Engineering College**. I focus on building practical, zero-friction software and strengthening core backend engineering fundamentals—ranging from **Java & Spring Boot REST APIs** to systematic **Data Structures & Algorithms** analysis.
+I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student at **Netaji Subhash Engineering College**. I focus on building practical, evidence-backed software and strengthening core backend engineering fundamentals—ranging from **Java & Spring Boot REST APIs** to systematic **Data Structures & Algorithms** analysis and applied AI tooling.
 
 | Domain | Focus |
 | :--- | :--- |
 | 🎓 **Education** | B.Tech CSE (Internet of Things) — Netaji Subhash Engineering College (MAKAUT) |
 | ⚙️ **Backend Engineering** | Designing & building RESTful APIs with **Java** and **Spring Boot** |
 | 🧠 **Problem Solving** | Practicing **DSA in Java** and benchmarking time vs. space trade-offs |
-| 🌐 **Web & Collaboration** | Shipping student-focused React/Vite apps & contributing to team repositories |
+| 🤖 **Applied AI & Web** | Shipping source-grounded web apps (**CareBrief**, **InfraAudit-AI**) & contributing to team builds |
 
 ---
 
@@ -54,32 +56,47 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧭 <a href="https://github.com/adityaforgit/grade-compass">GradeCompass</a></h3>
+      <h3>🩺 <a href="https://github.com/adityaforgit/Care-Brief">CareBrief</a></h3>
       <p>
-        Built to answer the pre-exam question every classmate asks:
-        <em>“What score do I need in the final to reach my target grade?”</em>
+        <strong>Bring your records. Know what to ask.</strong> A Gemini-powered bridge that turns messy medical records and family voice notes into a structured, one-page summary for clinician review.
       </p>
       <ul>
-        <li><strong>Zero-friction access:</strong> Login-free grade calculator tailored for MAKAUT students.</li>
-        <li><strong>Precision planning:</strong> Select branch, semester, and subject, enter internal marks, and compute exact final exam targets.</li>
-        <li><strong>Stack:</strong> React &amp; Vite.</li>
+        <li><strong>Multi-format ingestion:</strong> Reads PDFs, scanned pages, photos, audio, and typed family notes.</li>
+        <li><strong>Source-grounded verification:</strong> Flags allergy conflicts, missing info, unreadable doses, and duplicate ingredients—linked directly to original sources.</li>
+        <li><strong>Built for:</strong> PromptWars &times; Hoollow 1.0 (Hack2Skill &middot; Societal Benefit track).</li>
       </ul>
-      <a href="https://github.com/adityaforgit/grade-compass">
-        <img src="https://socialify.git.ci/adityaforgit/grade-compass/image?description=1&font=Inter&language=1&name=1&owner=1&theme=Dark" alt="GradeCompass Repository Card" width="100%" />
+      <p>
+        <a href="https://care-brief-seven.vercel.app">
+          <img src="https://img.shields.io/badge/Live_Demo-care--brief--seven.vercel.app-0284c7?style=flat-square&logo=vercel&logoColor=white" alt="CareBrief Live Demo" />
+        </a>
+        <a href="https://github.com/adityaforgit/Care-Brief">
+          <img src="https://img.shields.io/badge/GitHub-adityaforgit%2FCare--Brief-0f172a?style=flat-square&logo=github&logoColor=white" alt="CareBrief Repo" />
+        </a>
+      </p>
+      <a href="https://github.com/adityaforgit/Care-Brief">
+        <img src="https://socialify.git.ci/adityaforgit/Care-Brief/image?description=1&font=Inter&language=1&name=1&owner=1&theme=Dark" alt="CareBrief Repository Card" width="100%" />
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/AlgoAstra-Team/unnati-portal">Unnati Portal</a></h3>
+      <h3>🏗️ <a href="https://github.com/Tmepass-Coders/InfraAudit-AI">InfraAudit-AI</a></h3>
       <p>
-        A collaborative team platform bridging real-world community challenges with academic institutions and industry partners.
+        An AI-assisted engineering review platform for <strong>NHAI Detailed Project Report (DPR)</strong> validation, cross-document consistency checking, and evidence-backed audit reporting.
       </p>
       <ul>
-        <li><strong>Collaborative workflow:</strong> Built in a multi-contributor team environment at AlgoAstra-Team.</li>
-        <li><strong>Impact-driven:</strong> Connects community problem statements with universities and industry stakeholders.</li>
-        <li><strong>Focus:</strong> Structured team development &amp; integration.</li>
+        <li><strong>Automated DPR verification:</strong> Extracts document data, checks BOQ arithmetic, and validates technical compliance.</li>
+        <li><strong>Traceable evidence workbench:</strong> Links every finding to its source document, page/cell reference, raw vs. normalized values, and extracted snippet.</li>
+        <li><strong>Built for:</strong> NHAI Innovation Hackathon 8.0.</li>
       </ul>
-      <a href="https://github.com/AlgoAstra-Team/unnati-portal">
-        <img src="https://socialify.git.ci/AlgoAstra-Team/unnati-portal/image?description=1&font=Inter&language=1&name=1&owner=1&theme=Dark" alt="Unnati Portal Repository Card" width="100%" />
+      <p>
+        <a href="https://infraaudit-ai.vercel.app">
+          <img src="https://img.shields.io/badge/Live_App-infraaudit--ai.vercel.app-0284c7?style=flat-square&logo=vercel&logoColor=white" alt="InfraAudit-AI Live App" />
+        </a>
+        <a href="https://github.com/Tmepass-Coders/InfraAudit-AI">
+          <img src="https://img.shields.io/badge/GitHub-Tmepass--Coders%2FInfraAudit--AI-0f172a?style=flat-square&logo=github&logoColor=white" alt="InfraAudit-AI Repo" />
+        </a>
+      </p>
+      <a href="https://github.com/Tmepass-Coders/InfraAudit-AI">
+        <img src="https://socialify.git.ci/Tmepass-Coders/InfraAudit-AI/image?description=1&font=Inter&language=1&name=1&owner=1&theme=Dark" alt="InfraAudit-AI Repository Card" width="100%" />
       </a>
     </td>
   </tr>
@@ -92,7 +109,7 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
 ```text
 ├── ☕ Java Backend Development       ──▶ Building structured REST APIs with Spring Boot
 ├── 📐 Algorithms & Data Structures   ──▶ Practicing in Java & comparing time/space costs
-└── 🤝 Collaborative Engineering      ──▶ Contributing to AlgoAstra-Team/unnati-portal
+└── 🤝 Collaborative Engineering      ──▶ Contributing to AlgoAstra-Team/unnati-portal & Tmepass-Coders/InfraAudit-AI
 ```
 
 ---
@@ -122,7 +139,7 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
 
 <div align="center">
 
-Open to collaborating on **Java / Spring Boot** backends, **React** web tools, and **IoT / CS** engineering projects.
+Open to collaborating on **Java / Spring Boot** backends, **React** web tools, **Applied AI**, and **IoT / CS** engineering projects.
 
 <p>
   <a href="mailto:adityathakur03012006@gmail.com">
@@ -133,6 +150,6 @@ Open to collaborating on **Java / Spring Boot** backends, **React** web tools, a
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="./assets/footer-banner.svg" width="100%" alt="Footer Wave" />
 
 </div>
