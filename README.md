@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/adityaforgit">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Netaji+Subhash+Engineering+College+%E2%80%A2+CSE+(IoT);Building+REST+APIs+with+Java+%26+Spring+Boot;Practicing+DSA+%26+Complexity+Analysis+in+Java;Creator+of+GradeCompass+%E2%80%A2+Contributor+at+Unnati+Portal" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Netaji+Subhash+Engineering+College+%E2%80%A2+CSE+(IoT);Building+REST+APIs+with+Java+%26+Spring+Boot;Practicing+DSA+%26+Complexity+Analysis+in+Java;Creator+of+GradeCompass+%E2%80%A2+Contributor+at+Unnati+Portal" alt="Typing SVG" />
 </a>
 
 <br />
@@ -40,16 +40,12 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
 
 ## 🛠️ Tech Stack & Core Skills
 
-<div align="center">
-
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000) |
 | **Backend & CS** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=for-the-badge&logo=fastapi&logoColor=white) ![DSA](https://img.shields.io/badge/DSA_%26_Complexity-1E293B?style=for-the-badge&logo=leetcode&logoColor=FFA116) |
 | **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) |
 | **Domain & Tools** | ![IoT](https://img.shields.io/badge/Internet_of_Things-0F766E?style=for-the-badge&logo=espressif&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
-
-</div>
 
 ---
 
@@ -69,7 +65,7 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
         <li><strong>Stack:</strong> React &amp; Vite.</li>
       </ul>
       <a href="https://github.com/adityaforgit/grade-compass">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=adityaforgit&repo=grade-compass&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GradeCompass Repo Card" width="100%" />
+        <img src="https://socialify.git.ci/adityaforgit/grade-compass/image?description=1&font=Inter&language=1&name=1&owner=1&theme=Dark" alt="GradeCompass Repository Card" width="100%" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -83,7 +79,7 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
         <li><strong>Focus:</strong> Structured team development &amp; integration.</li>
       </ul>
       <a href="https://github.com/AlgoAstra-Team/unnati-portal">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlgoAstra-Team&repo=unnati-portal&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Unnati Portal Repo Card" width="100%" />
+        <img src="https://socialify.git.ci/AlgoAstra-Team/unnati-portal/image?description=1&font=Inter&language=1&name=1&owner=1&theme=Dark" alt="Unnati Portal Repository Card" width="100%" />
       </a>
     </td>
   </tr>
@@ -94,9 +90,9 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
 ## ⚡ Current Engineering Focus
 
 ```text
-├── ☕ Java Backend Development    ──▶ Building structured REST APIs with Spring Boot
-├── 📐 Algorithms & Data Structures ──▶ Practicing in Java & comparing time/space costs
-└── 🤝 Collaborative Engineering   ──▶ Contributing to AlgoAstra-Team/unnati-portal
+├── ☕ Java Backend Development       ──▶ Building structured REST APIs with Spring Boot
+├── 📐 Algorithms & Data Structures   ──▶ Practicing in Java & comparing time/space costs
+└── 🤝 Collaborative Engineering      ──▶ Contributing to AlgoAstra-Team/unnati-portal
 ```
 
 ---
@@ -106,8 +102,8 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
 <div align="center">
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=adityaforgit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" height="175" alt="Aditya's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaforgit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=adityaforgit&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" height="170" alt="Aditya's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaforgit&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" height="170" alt="Top Languages" />
 </p>
 
 <p>
@@ -115,7 +111,7 @@ I'm **Aditya Thakur**, a **B.Tech Computer Science & Engineering (IoT)** student
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaforgit&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=0284c7&point=f8fafc&area=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adityaforgit&theme=tokyonight" width="100%" alt="GitHub Contribution Summary" />
 </p>
 
 </div>
